@@ -1,0 +1,33 @@
+{
+  "name": "@jswork/build-stamp",
+  "version": "1.0.0",
+  "description": "Stamp built static sites with version, time and git info.",
+  "main": "./dist/index.cjs.js",
+  "module": "./dist/index.esm.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "bun test",
+    "release": "release-it"
+  },
+  "license": "MIT",
+  "keywords": [
+    "build-stamp",
+    "build-info",
+    "static-site",
+    "html-comment"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tslib": "^2.6.2",
+    "tsup": "^8.0.1",
+    "typescript": "^5.4.5"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}
