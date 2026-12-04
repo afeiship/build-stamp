@@ -1,6 +1,6 @@
 {
   "name": "@jswork/build-stamp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Stamp built static sites with version, time and git info.",
   "main": "./dist/index.cjs.js",
   "module": "./dist/index.esm.js",
